@@ -1,0 +1,7 @@
+# Hardener SSH Configuration - Linux-Hardened-web-lab
+PermitRootLogin no
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries 3
+AllowUsers labadmin
